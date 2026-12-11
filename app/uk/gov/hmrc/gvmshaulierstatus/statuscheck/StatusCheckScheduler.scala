@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package uk.gov.hmrc.gvmshaulierstatus.statusCheck
+package uk.gov.hmrc.gvmshaulierstatus.statuscheck
 
 import org.apache.pekko.actor.ActorSystem
 import play.api.Logging
