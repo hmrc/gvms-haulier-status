@@ -17,7 +17,7 @@
 package uk.gov.hmrc.gvmshaulierstatus.config
 
 import com.google.inject.{AbstractModule, Provides}
-import uk.gov.hmrc.gvmshaulierstatus.statusCheck.StatusCheckScheduler
+import uk.gov.hmrc.gvmshaulierstatus.statuscheck.StatusCheckScheduler
 import uk.gov.hmrc.play.bootstrap.config.ServicesConfig
 
 import javax.inject.Named
